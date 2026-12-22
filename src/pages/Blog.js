@@ -130,7 +130,7 @@ export default class Blog extends Component {
                   />
                   <div className="meta">
                     { post.timestampISO.split('T')[0] }
-                    {' by '}
+                    {' 作者 '}
                     <a
                       target="_blank"
                       href={`${CONSTANTS.bbs}/user/${post.user.username}`}

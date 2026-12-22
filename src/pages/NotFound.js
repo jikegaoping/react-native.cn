@@ -11,7 +11,7 @@ export default class NotFound extends React.Component {
     return (
       <section className="content">
         <Container>
-          <Panel header="404 Not Found" bsStyle="danger">
+          <Panel header="页面未找到" bsStyle="danger">
             ——你所寻找的页面已经不存在了。
           </Panel>
         </Container>

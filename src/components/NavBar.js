@@ -60,14 +60,14 @@ export default class MyNavBar extends React.Component {
         target={newTab && '_blank'}
       >
         {v.text}
-        {v.hot && <div className="hotSign"><img src={imageHot} alt="hot" /></div>}
+        {v.hot && <div className="hotSign"><img src={imageHot} alt="热门" /></div>}
       </NavItem>
     ) : (
       <LinkContainer to={v.href} onClick={v.onClick || this.noop} key={v.section}>
         <NavItem>
           {v.text}
           {viewRecords && v.checkViewed && !!viewRecords[v.checkViewed].left && <Badge />}
-          {v.hot && <div className="hotSign"><img src={imageHot} alt="hot" /></div>}
+          {v.hot && <div className="hotSign"><img src={imageHot} alt="热门" /></div>}
         </NavItem>
       </LinkContainer>
     );
@@ -94,7 +94,7 @@ export default class MyNavBar extends React.Component {
                 className="nav-home"
                 to={{ pathname: '/' }}
               >
-                <img src={imageLogo} alt="logo" />
+                <img src={imageLogo} alt="标志" />
                 React Native
               </Link>
             </Navbar.Brand>
@@ -114,7 +114,12 @@ export default class MyNavBar extends React.Component {
                 )
               }
             </NavDropdown>
-            <Navbar.Toggle />
+            <Navbar.Toggle>
+              <span className="sr-only">打开导航</span>
+              <span className="icon-bar" />
+              <span className="icon-bar" />
+              <span className="icon-bar" />
+            </Navbar.Toggle>
           </Navbar.Header>
           <Navbar.Collapse>
             <Nav>
