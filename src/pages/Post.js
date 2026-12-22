@@ -50,7 +50,7 @@ export default class Post extends Component {
                 />
                 <div className="meta">
                   {body.timestampISO.split('T')[0]}
-                  {' by '}
+                  {' 作者 '}
                   <a
                     target="_blank"
                     href={`${CONSTANTS.bbs}/user/${body.user.username}`}

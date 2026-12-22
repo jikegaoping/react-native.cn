@@ -33,10 +33,10 @@ export default function (params) {
 
   app.use((req, res) => {
     res.send(`<!doctype html>
-<html>
+<html lang="zh-CN">
 <head>
 ${
-    res.ssrMeta || '<title>Loading...</title>'
+    res.ssrMeta || '<title>加载中...</title>'
       }
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta httpEquiv="X-UA-Compatible" content="IE=Edge" />

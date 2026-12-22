@@ -79,7 +79,7 @@ export default class Page extends React.Component {
       if (err.code === 404) {
         return (
           <section className="content">
-            <Panel header="404 Not Found" bsStyle="danger">
+            <Panel header="页面未找到" bsStyle="danger">
               ——你所寻找的页面已经不存在了。
             </Panel>
           </section>
